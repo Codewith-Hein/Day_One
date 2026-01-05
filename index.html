@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day One</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* nav-bar */
+        nav {
+            width: 100%;
+            background-color: #DDDDDD;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #0e0d0d;
+            padding: 10px;
+        }
+
+        .right ul {
+            display: flex;
+            list-style: none;
+            gap: 10px;
+
+        }
+
+        .right ul li a {
+            text-decoration: none;
+            color: rgb(30, 30, 30);
+        }
+
+        /* main */
+
+
+        .sections {
+            display: flex;
+        }
+
+        .box {
+
+            height: 200px;
+            width: calc(100%/3);
+            padding: 12px 8px;
+        }
+
+        .box h3 {
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        /* hero_section */
+
+        .hero_section {
+            height: 450px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .left_side {
+            width: 75%;
+            height: 100%;
+            background-color: yellow;
+            padding: 10px;
+        }
+
+        .right_side {
+            width: 25%;
+            height: 100%;
+            background-color: #0000FF;
+            padding: 30px;
+        }
+
+        /* footer */
+        footer {
+            background-color: #0B9FDE;
+            text-align: center;
+            width: 100%;
+
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">
+                <h1>LOGO</h1>
+            </div>
+            <div class="right">
+                <ul>
+                    <li><a href="">home</a></li>
+                    <li><a href="">about</a></li>
+                    <li><a href="">contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="sections">
+            <div style="background-color: #BF77BA;" class="box">
+                <h3>Product Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur...</p>
+            </div>
+            <div style="background-color: #0000FF;" class="box">
+                <h3>Product Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur...</p>
+            </div>
+            <div style="background-color: #008000;" class="box">
+                <h3>Product Title</h3>
+                <p>Lorem ipsum dolor sit amet consectetur...</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="hero_section">
+        <div class="left_side">
+            <h2>Title</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam provident quae possimus enim voluptatem
+                repellat quis a. Deserunt, amet aut, quo ab molestias, voluptatum nulla exwehwhewuhndiwo </p>
+        </div>
+        <div class="right_side">
+            <h2>SideBar</h2>
+            <ul>
+                <li>facebook</li>
+                <li>google</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <footer>Page footer</footer>
+</body>
+
+</html>
